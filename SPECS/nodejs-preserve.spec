@@ -10,7 +10,7 @@
 Summary:       Temporarily substitute tokens in the given string with placeholders
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       0.2.0
-Release:       4%{?dist}
+Release:       5%{?dist}
 License:       MIT
 URL:           https://github.com/jonschlinkert/preserve
 Source0:       http://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -56,6 +56,9 @@ mocha -R spec
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.2.0-5
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Tue Feb 16 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.2.0-4
 - Use macro in -runtime dependency
 
